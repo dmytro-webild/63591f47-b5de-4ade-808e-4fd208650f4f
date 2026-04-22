@@ -102,6 +102,8 @@ export default function LandingPage() {
             description="Estamos na Av. Saramenha 1539. Venha nos visitar ou faça seu pedido pelo WhatsApp!"
             buttonText="WhatsApp"
             useInvertedBackground={false}
+            background={{ variant: "gradient-bars" }}
+            mediaAnimation="slide-up"
             onSubmit={(email) => console.log("Form submitted", email)}
           />
         </div>
